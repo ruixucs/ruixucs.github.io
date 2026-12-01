@@ -13,7 +13,7 @@
     <main class="page">
       <section class="profile" id="about" aria-label="About">
         {% if settings.photo %}
-          <div class="profile__photo">
+          <figure class="profile__photo">
             <picture>
               {% if site.imagemagick.enabled %}
                 <source
@@ -28,7 +28,10 @@
                 onerror="this.onerror=null;var s=this.parentNode.querySelector('source');if(s){s.parentNode.removeChild(s);}"
               >
             </picture>
-          </div>
+            {% if settings.photo_credit %}
+              <figcaption class="profile__photo-credit">{{ settings.photo_credit | escape }}</figcaption>
+            {% endif %}
+          </figure>
         {% endif %}
         <div class="profile__intro">
           <h1 class="profile__name">{{ settings.name }}</h1>

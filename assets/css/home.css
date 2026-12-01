@@ -119,12 +119,20 @@ strong {
 
 .profile__photo {
   flex: 0 0 280px;
+  margin: 0;
 }
 
 .profile__photo img {
   display: block;
   width: 100%;
   height: auto;
+}
+
+.profile__photo-credit {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.875rem;
+  text-align: center;
 }
 
 .profile__intro {

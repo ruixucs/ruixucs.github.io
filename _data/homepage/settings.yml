@@ -5,8 +5,9 @@ name: Ray Xu
 # Shown as plain text so the address is harder to scrape.
 email: rui.xu3 at mail dot mcgill dot ca
 
-photo: assets/img/prof_pic.jpg
-photo_alt: Illustration of Ray studying at a desk
+photo: assets/img/ray-xu.jpg
+photo_alt: Ray Xu sitting on a bench by the water
+photo_credit: Credit to Eric Niu
 
 # Links under the bio, separated by " / ".
 links:
